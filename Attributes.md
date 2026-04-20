@@ -1,1 +1,6 @@
-Attributes 
+STRength
+DEXterity
+CONstitution
+INTelligence
+WISdom
+CHArisma
