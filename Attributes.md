@@ -1,6 +1,6 @@
-STRength
-DEXterity
-CONstitution
-INTelligence
-WISdom
-CHArisma
+- STRength
+- DEXterity
+- CONstitution
+- INTelligence
+- WISdom
+- CHArisma
